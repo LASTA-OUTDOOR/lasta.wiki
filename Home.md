@@ -17,24 +17,31 @@ Welcome to the official wiki for Lasta, an Android application developed as part
 
 Lasta is an Android app designed to assist users in finding ideal outdoor activity spots like hiking, climbing, biking, etc. It serves as a go-to tool for discovering suitable locations for various outdoor activities.
 
+Certainly! Here's an improved version of the "Getting Started" and "Installation" sections for your GitHub wiki page:
+
 ---
 
 ## Getting Started
 
-Before you begin using Lasta, ensure you meet the following prerequisites:
+Before you start using Lasta, it's essential to understand why an internet connection is required during account creation. Lasta offers offline mode support, allowing you to access certain features without an active internet connection. However, to enable this functionality and ensure a seamless user experience, an account needs to be created and authenticated online initially. This account information is securely stored to facilitate offline mode and sync your data across devices when connected.
 
-- Android Device: Running Android 9 (Pie)
-- Internet Connection: For initial setup and updates
+To get started with Lasta, make sure you meet the following prerequisites:
+
+- **Android Device**: Running Android 9 (Pie) or later
+- **Internet Connection**: Required for initial account creation and updates
 
 ---
 
 ## Installation
 
-To install Lasta on your Android device, follow these steps:
+You can install Lasta on your Android device by downloading the APK file from our GitHub releases page. Follow these steps to install Lasta:
 
-1. Step 1: Enable installation from unknown sources in your device settings.
-2. Step 2: Download the Lasta APK file from [Download Link].
-3. Step 3: Open the APK file and follow the on-screen instructions to install Lasta.
+1. **Step 1**: Enable installation from unknown sources in your device settings.
+2. **Step 2**: Download the latest release APK file from the [Lasta Releases Page](https://github.com/LASTA-OUTDOOR/lasta/releases).
+   - Look for the file named `release-apk-vX.Y.Z.apk`, where `X.Y.Z` corresponds to the latest version number.
+3. **Step 3**: Open the downloaded APK file and follow the on-screen instructions to install Lasta on your device.
+
+By following these steps, you'll have Lasta installed and ready to explore!
 
 ---
 
