@@ -24,7 +24,7 @@ User entry defined by userId:
   
 ### `user_activities`
 User Activity defined by userId:
-- `Climbing`: array of objects with fiels:
+- `Climbing`: array of objects with fields:
   - `activityId`: string
   - `timeStarted`: timestamp
   - `timeFinished`: timestamp
@@ -46,8 +46,6 @@ User Activity defined by userId:
   - `elevationChange`: float
 
 ### `activities`
-This is just a generic schema but for readability's sake is defined only once in this document.
-This schema is implemented in all sub-schemas below with all fields the same.
 Each Activity by activityId:
 - `activityId`: string (unique identifier for each activity)
 - `osmId`: integer (OpenStreetMap identifier)
@@ -62,20 +60,20 @@ Each Activity by activityId:
   - `rating`: integer
 - `difficulty`: string (difficulty level of the activity)
 - `activityImageUrl`: string (URL to the activity image)
+- `climbingStyle`: string (What type of climbing this activity represents)
+- `elevationTotal`: float (How much you have to climb)
+- `from`: string (Starting point of activity)
+- `to`: string (End point of activity)
+- `distance`: float (Total distance of the activity)
 
-### `climbing_activities`
-
-- `climbing_style`: string (style of climbing)
-- `elevationTotal`: float (total elevation climbed)
-
-### `hiking_activities`
-
-- `from`: string (starting point of the hike)
-- `to`: string (destination of the hike)
-- `distance`: float (distance covered during the hike)
-
-### `biking_activities`
-
-- `from`: string (starting point of the bike ride)
-- `to`: string (destination of the bike ride)
-- `distance`: float (distance covered during the bike ride)
+### `conversations`
+Each conversation document is identified by concatenation of the 2 userIds 
+of the people interacting with each other
+- `members`: array of strings:
+    - `userId0`: string
+    - `userId1`: string
+- `messages`: array of object message defined below
+    - `content`: string (message content)
+    - `from`: string (userId of the sender)
+    - `timeStamp`: timestamp (time when message was sent)
+- `lastMessage`: object message
