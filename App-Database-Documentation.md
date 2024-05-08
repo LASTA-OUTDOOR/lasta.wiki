@@ -77,3 +77,8 @@ of the people interacting with each other
     - `from`: string (userId of the sender)
     - `timeStamp`: timestamp (time when message was sent)
 - `lastMessage`: object message
+
+### `user_fcm_tokens`
+Each user token document is identified by the user's id
+- `token` : string (token associated)
+- `createdAt` : Timestamp (date/time at which the token was created)
